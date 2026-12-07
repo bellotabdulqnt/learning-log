@@ -9,7 +9,7 @@ def main():
 
 
 def question():
-    deepq = input("What is the Answer to the Great Question of Life, the Universe, and Everything? ")
+    deepq = input("What is the Answer to the Great Question of Life, the Universe, and Everything? ").strip()
     if deepq != "42":
         deepql = list(deepq)
         for i in deepql:
@@ -25,7 +25,6 @@ def question():
             deepq = deepqla
     else:
         pass
-    print(deepq.lower())
     return deepq.lower()
 
 main()

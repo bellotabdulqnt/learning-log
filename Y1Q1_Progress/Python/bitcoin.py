@@ -9,7 +9,7 @@ try:
         print("Missing command-line argument")
     elif len(sys.argv) == 2 and str(int(float(sys.argv[1]))).isdigit():
         bitcoin_amount = float(sys.argv[1])
-        print(f"${bitcoin_amount * float(bitjson["data"]["priceUsd"]):,.4f}")
+        sys.exit(f"${bitcoin_amount * float(bitjson["data"]["priceUsd"]):,.4f}")
 
 
 except Exception:

@@ -8,7 +8,9 @@ def main():
         p = inflect.engine()
         dateofbirth = input("Date of Birth: ")
         minofbirth = minutegrab(dateofbirth)
-        print(p.number_to_words(minofbirth).capitalize(), "minutes")
+        finaldob = p.number_to_words(minofbirth).capitalize()
+        final_dob = re.sub(r"\b and\b", "", finaldob)
+        print(final_dob, "minutes")
     except (AttributeError, ValueError):
         sys.exit("Invalid date")
 

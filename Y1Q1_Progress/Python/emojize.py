@@ -7,5 +7,5 @@ for word in emjtext_list:
         emjtext_list[emjtext_list.index(word)] = wordnew
 
 
-outputtext = "".join(emjtext_list)
+outputtext = " ".join(emjtext_list)
 print(f"Output: {outputtext}")

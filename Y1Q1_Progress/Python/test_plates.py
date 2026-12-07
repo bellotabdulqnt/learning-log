@@ -1,9 +1,29 @@
 from plates import is_valid
-def test_isvalid():
-    assert is_valid("CS50")
 
-def test_isvalid_punct():
-    assert not is_valid("PI3.14")
 
-def test_isvalid_long():
-    assert not is_valid("OUTATIME")
+def test_length():
+    assert is_valid("AA") == True
+    assert is_valid("ABCDEF") == True
+    assert is_valid("A") == False
+    assert is_valid("ABCDEFG") == False
+
+
+def test_beginning_letters():
+    assert is_valid("CS50") == True
+    assert is_valid("50") == False
+    assert is_valid("A2") == False
+
+
+def test_number_placement():
+    assert is_valid("AAA222") == True
+    assert is_valid("AAA22A") == False
+    assert is_valid("CS50P") == False
+
+
+def test_zero_placement():
+    assert is_valid("CS05") == False
+
+
+def test_punctuation():
+    assert is_valid("PI3.14") == False
+    assert is_valid("CS 50") == False

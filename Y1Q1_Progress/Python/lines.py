@@ -16,7 +16,7 @@ def linecounter(filename):
 
     with open(filename) as file:
         for row in file:
-            if row.lstrip().startswith("#") or row=="\n":
+            if row.lstrip().startswith("#") or row.lstrip() == "":
                 pass
             else:
                 i+=1

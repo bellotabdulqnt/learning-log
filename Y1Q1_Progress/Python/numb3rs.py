@@ -9,6 +9,8 @@ def main():
 
 def validate(ip):
     ipdigit = re.search(r"^(\d{0,3})\.(\d{0,3})\.(\d{0,3})\.(\d{0,3})$", ip)
+    if not ipdigit:
+        return False
     first, second, third, fourth = int(ipdigit.group(1)), int(ipdigit.group(2)), int(ipdigit.group(3)), int(ipdigit.group(4))
     if first<=255 and second<=255 and third<=255 and fourth<=255:
         if all(

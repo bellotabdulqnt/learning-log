@@ -16,7 +16,7 @@ while True:
         order = input("Item: ").lower().title()
         if order in menu:
             total = total + menu[order]
-            print(f"Total: ${round(total, 2)}")
+            print(f"Total: ${round(total, 2):.2f}")
         else:
             pass
     except EOFError:

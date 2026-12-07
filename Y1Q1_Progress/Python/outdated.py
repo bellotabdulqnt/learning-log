@@ -20,7 +20,7 @@ while True:
             old_date = input("Date: ")
             month, day, year = old_date.replace(",", "").replace("/", " ").split()
             day, year = [int(day), int(year)]
-            if month.isalpha():
+            if month.isalpha() and "," in old_date and "/" not in old_date:
                 month_digit = months_dict[month.lower().capitalize()]
             elif month.isnumeric():
                 month_digit = int(month)
